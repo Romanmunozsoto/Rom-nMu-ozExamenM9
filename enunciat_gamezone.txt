@@ -1,0 +1,25 @@
+EXAMEN RA3 — GameZone (Torneig de Videojocs)
+
+1. Importa el fitxer gamezone.sql a la teva base de dades.
+
+2. index.html
+   - Crea un formulari amb un camp de text on l'usuari pugui escriure
+     el NOM D'UN EQUIP (ex: "Phoenix Esports", "Barcelona Wolves"...).
+   - El formulari enviarà les dades a query.php mitjançant POST.
+
+3. query.php
+   - Connecta't a la base de dades.
+   - Realitza una consulta que mostri totes les partides on ha participat
+     l'equip introduït (tant com equip local com visitant), juntament amb
+     el nom de l'equip rival i el resultat.
+   - Mostra els resultats en una TAULA HTML amb les columnes:
+     Data | Joc | Equip Rival | Punts Propis | Punts Rival | Resultat
+   - La columna "Resultat" ha de mostrar:
+     · "Victòria" si l'equip consultat ha guanyat
+     · "Derrota" si ha perdut
+     · "Empat" si han empatat
+   - A sota de la taula, mostra:
+     · El nombre total de partides jugades.
+     · El nombre de victòries, derrotes i empats.
+   - Si no es troben resultats, mostra el missatge:
+     "No s'han trobat partides per a l'equip indicat."
